@@ -1,0 +1,11 @@
+(capcut_tts) C:\E\CapcutTTS\capcut-tts-api>python -m capcut_tts_api.cli tts-new ^
+More? --text "Xin chào đây là thử nghiệm" ^
+More? --voice vi_female_huong
+200
+{"ret":"0","errmsg":"success","svr_time":1785999965,"log_id":"20260806150604EF25429C38E1A7D6C324","systime":"1785999965","data":{"tasks":[{"id":"6a74325cc86ed201ec56eefd_8_0","status":"queueing","token":"511cfae969bca56f0964aeff0e94897f","context":"e104a794-de89-4d70-838a-a3e73498ceaf","estimated_time":1683,"detail_info":"","req_key":"","inqueue_amount":1,"inqueue_time":41,"inqueue_time_ms":41,"benefit_info":{"benefit_log_id":"","benefit_log_extra":"","benefit_type":""},"estimated_process_time":0}],"failed_tasks":[]}}
+
+(capcut_tts) C:\E\CapcutTTS\capcut-tts-api>python -m capcut_tts_api.cli tts-query ^
+More? --task-id 6a74325cc86ed201ec56eefd_8_0 ^
+More? --token 511cfae969bca56f0964aeff0e94897f
+200
+{"ret":"0","errmsg":"success","svr_time":1786000231,"log_id":"20260806151031D7F2D9D4C64D53D6A7F8","systime":"1786000231","data":{"tasks":[{"id":"6a74325cc86ed201ec56eefd_8_0","bind_id":"4b9de832-2b9f-4495-94ed-034e2e0018e3","status":"succeed","payload":"{\"audio_subtitles\":[{\"speech_url\":\"https://v16m-default.tiktokcdn.com/fc9dff90e54d3b7cb37a034ea032062b/6aead95e/video/tos/alisg/tos-alisg-v-b90455-sg/oEqdB7HMEADHBclwEdA0kBxRAxFl1UfeRgiDJE/?a=1775\u0026bti=aHJibHdwd2dieG8xeHNmZm9gdW9eK2ZiYWxgcWBeOg%3D%3D\u0026\u0026bt=125\u0026ft=cApXJCz7ThWHhQe6LGZmo0P\u0026mime_type=audio_mpeg\u0026rc=ajo8aXc5cnE2PGYzOGY6NEBpajo8aXc5cnE2PGYzOGY6NEAwbGhtMmRjMW5hLS1kLTFzYSMwbGhtMmRjMW5hLS1kLTFzcw%3D%3D\u0026vvpl=1\u0026l=20260806150604EF25429C38E1A7D6C324\u0026btag=e00070000\",\"speech_vid\":\"v1470cg5000cd9q34nfog65tpfk9o73g\",\"utterances\":[],\"duration\":1392,\"hit_cache\":false,\"platform\":\"sami\",\"invalid_input\":false,\"un_support_ssml\":true,\"text\":\"Xin chào đây là thử nghiệm\",\"speed\":\"\",\"msg\":\"\",\"code\":0,\"text_lan\":\"\",\"speaker_id\":\"vi_female_huong\"}],\"scene\":\"text_to_speech\"}","progress":100,"duration":718,"start_time":1785999964963,"estimated_time":0,"failed_node_key":"sami_text_to_speech","actual_inqueue_time_ms":39}]}}
